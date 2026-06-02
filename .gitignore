@@ -1,0 +1,23 @@
+.idea/
+__MACOSX/
+.DS_Store
+*pycache*
+*.pyc
+*.egg-info
+*.mp4
+*build/
+# *.pem
+*.webm
+*.jpg
+*.svo
+*.png
+# Large data / models
+training/checkpoints/
+training/lerobot_dataset/
+collected_data/
+collected_data_new_grasp/
+collected_data_grasp_only/
+# Python venv
+.venv*/
+*.safetensors
+*.hdf5

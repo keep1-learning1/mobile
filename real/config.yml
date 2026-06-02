@@ -1,0 +1,35 @@
+# Teleoperation connection settings for RealMan integration.
+arms:
+  left: "192.168.1.20:8080"
+  right: null
+
+streams:
+  left: null
+  right: null
+  head: "127.0.0.1:5555"
+
+motion:
+  linear_speed: 10
+  blend_radius: 0
+  trajectory_connect: 0
+  max_joint_step_deg: 5.0
+
+hand:
+  enable: true
+  controller: modbus_hand
+  scale: 9000
+  open_position: 0
+  closed_position: 9000
+  timeout: 0
+
+camera_to_arm_base:
+  left:
+    - [1.0, 0.0, 0.0, 0.0]
+    - [0.0, 1.0, 0.0, 0.0]
+    - [0.0, 0.0, 1.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
+  right:
+    - [1.0, 0.0, 0.0, 0.0]
+    - [0.0, 1.0, 0.0, 0.0]
+    - [0.0, 0.0, 1.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
